@@ -1,0 +1,11 @@
+# Website Build Skill product site
+
+> Product site and pinned public documentation for Website Build Skill: AI website research, design, accessibility, SEO, AEO, and security workflow.
+
+Live site: https://website-build-skill.aunysillyme.dev/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/website-build-skill-site/blob/main/README.md): Build, doc refresh, publishing, and recovery instructions.
+- [Main skill repository](https://github.com/aunysillyme/website-build-skill): Installable skill pack (`npx website-build-skill`), adapters, and checks.
+- [Live documentation](https://website-build-skill.aunysillyme.dev/): Public product site and guides.
