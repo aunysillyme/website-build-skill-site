@@ -27,3 +27,17 @@ Adapted from [model-orchestrator](https://github.com/aunysillyme/model-orchestra
 ## Recovery
 
 On failed checks, do not promote the build. Use Vercel rollback to a previously verified deployment and compare live build-info.json to the intended commit. No uptime monitor or unattended recovery service is configured.
+
+## Common questions
+
+### What is the difference between website-build-skill-site and website-build-skill?
+
+`website-build-skill-site` hosts the public product website and pinned documentation deployed at [website-build-skill.aunysillyme.dev](https://website-build-skill.aunysillyme.dev/). The installable AI skill pack and CLI live in [aunysillyme/website-build-skill](https://github.com/aunysillyme/website-build-skill).
+
+### How do I install Website Build Skill?
+
+Run `npx website-build-skill` or follow the host setup instructions in [aunysillyme/website-build-skill](https://github.com/aunysillyme/website-build-skill#readme).
+
+### Where should I open issues or ask questions?
+
+Open issues and start GitHub Discussions on the main skill repository at [aunysillyme/website-build-skill](https://github.com/aunysillyme/website-build-skill/discussions) so discussions stay with the package.
